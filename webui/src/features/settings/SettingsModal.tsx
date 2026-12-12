@@ -1,4 +1,4 @@
-import {
+timport {
   Flex,
   Stack,
   Input,
@@ -1430,6 +1430,7 @@ const PeerPermissionsTile = ({
 
 const languageNames: Record<string, string> = {
   en: "English",
+  cs: "Czech",
   de: "Deutsch",
   zh: "简体中文",
   "zh-TW": "繁體中文 (台灣)",
